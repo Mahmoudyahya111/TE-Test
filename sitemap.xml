@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+
+  <url>
+    <loc>https://mahmoudyahya111.github.io/Telegant-test/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahmoudyahya111.github.io/Telegant-test/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mahmoudyahya111.github.io/Telegant-test/"/>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+  </url>
+
+  <url>
+    <loc>https://mahmoudyahya111.github.io/Telegant-test/pages/shop.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahmoudyahya111.github.io/Telegant-test/pages/shop.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mahmoudyahya111.github.io/Telegant-test/pages/shop.html"/>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <url>
+    <loc>https://mahmoudyahya111.github.io/Telegant-test/pages/about.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahmoudyahya111.github.io/Telegant-test/pages/about.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mahmoudyahya111.github.io/Telegant-test/pages/about.html"/>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <url>
+    <loc>https://mahmoudyahya111.github.io/Telegant-test/pages/survey.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahmoudyahya111.github.io/Telegant-test/pages/survey.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mahmoudyahya111.github.io/Telegant-test/pages/survey.html"/>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+  </url>
+
+  <url>
+    <loc>https://mahmoudyahya111.github.io/Telegant-test/pages/track.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://mahmoudyahya111.github.io/Telegant-test/pages/track.html"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://mahmoudyahya111.github.io/Telegant-test/pages/track.html"/>
+    <lastmod>2025-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
+</urlset>

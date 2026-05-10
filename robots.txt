@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://mahmoudyahya111.github.io/Telegant-test/sitemap.xml
+
+# Block sensitive paths
+Disallow: /backend/
+Disallow: /js/checkout.js
